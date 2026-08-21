@@ -1,0 +1,6 @@
+url: https://github.com/Waverly-W/dsh-scratchpad
+name: Waverly-W/dsh-scratchpad
+category: ui
+description:
+  en: Quick temporary conversation and workspace manager for DeepSeek Harness Web GUI with dedicated top-level sidebar action and auto-pinned workspace group.
+  zh: DSH Web GUI 临时对话工作区自动化管理插件，在侧栏顶部提供一键新建临时会话快捷操作，自动聚合收纳并保持工作区分组始终置顶。
